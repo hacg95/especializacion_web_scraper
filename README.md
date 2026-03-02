@@ -9,11 +9,19 @@ Files:
 Quick setup (bash):
 
 ```bash
-python -m pip install -r "C:/Users/ACER/Harold/Uniminuto/4. Seguridad cloud/S7/Web Scrapping/web_scraper/requirements.txt"
-# Run the scraper (defaults to https://www.uniminuto.edu/)
-python "C:/Users/ACER/Harold/Uniminuto/4. Seguridad cloud/S7/Web Scrapping/web_scraper/scraper.py"
-# Save to custom file
-python "C:/Users/ACER/Harold/Uniminuto/4. Seguridad cloud/S7/Web Scrapping/web_scraper/scraper.py" "https://www.uniminuto.edu/" -o uniminuto.json
+# create a virtual environment if you like
+python -m venv .venv           # optional, creates .venv folder
+source .venv/bin/activate      # Linux/macOS
+# or .venv\Scripts\activate   # Windows PowerShell/CMD
+
+# install dependencies
+python -m pip install -r requirements.txt
+
+# run the scraper (defaults to https://www.uniminuto.edu/)
+python scraper.py
+
+# specify a URL and/or output file
+python scraper.py "https://www.uniminuto.edu/" -o uniminuto.json
 ```
 
 Notes:
